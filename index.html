@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="form">
+        <div>
+            <h1><span id="s_name"></span>Medical Store </h1>
+            <input type="text" name="" placeholder="Store name" id="entername">
+            <button type="button" id="done">Done</button><br>
+        </div>
+        <div>
+            <h2>Clear all data of this Store</h2>
+            <button id="clear" type="button">clear all data</button>
+        </div>
+        <div>
+            <h2>Add Medicine</h2>
+            <input id="medince" placeholder=" Medince name" type="text" value="">
+            <input id="amount" placeholder="How much" type="text" value="">
+            <button id="button_add" type="button">Add</button><br>
+        </div>
+
+        <div>
+            <h2>Search Medicine</h2>
+            <input id="medince_search" placeholder="Medicine name" type="text" value="">
+            <button id="button_sraech" type="button">Search</button>
+        </div>
+    </div>
+    <br>
+    <div id="tablediv">
+        <div id="table_first_div">
+            <button id="refresh_button">Refresh</button>
+            <h2>All Medicine</h2>
+                <table id="table">
+                    <tr>
+                        <th>Medicine</th>
+                        <th>Item</th>
+                    </tr>
+                </table>
+        </div>
+        <div>
+            <h2>Search result</h2>
+            <table id="table2">
+                <tr>
+                    <th>Medicine</th>
+                    <th>Item</th>
+                </tr>
+            </table>
+        </div>
+    </div>
+</body>
+<script src="javascript.js"></script>
+
+</html>
